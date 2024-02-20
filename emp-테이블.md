@@ -1,4 +1,4 @@
-INSERT INTO hr_dto_dep (dep_code, dep_name) VALUES
+INSERT INTO hr_dto_dep (depcode, depname) VALUES
 (101, '인사'),
 (102, '품질'),
 (103, '영업'),
