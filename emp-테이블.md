@@ -5,7 +5,7 @@ INSERT INTO hr_dto_dep (depcode, depname) VALUES
 (104, '생산'),
 (105, '자재');
 
-INSERT INTO hr_dto_emp ( depcode, empspot, empdate, empmail, empname, empnum, empphone, empposition, empssn, empvaca, password)
+INSERT INTO hr_dto_emp ( depart_id, empspot, empdate, empmail, empname, empnum, empphone, empposition, empssn, empvaca, password)
 VALUES 
 ( '101', '인턴', '2024-02-13', 'a@a.a', '김세중', '2400001', '010-1234-1234', '팀원', '940618', 15, '$2a$10$tbLpjbmAwUdeBUGiDh1aHefI5StYINOZG5p406I6r/iMIxEh6CMPy'),
 ( '102', '사원', '2024-02-14', 'b@b.b', '이지은', '2400002', '010-5678-5678', '대리', '950718', 10, '$2a$10$tbLpjbmAwUdeBUGiDh1aHefI5StYINOZG5p406I6r/iMIxEh6CMPy'),
