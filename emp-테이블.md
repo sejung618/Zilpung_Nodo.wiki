@@ -14,5 +14,5 @@ INSERT INTO employee ( depart_id,empadd, empspot, empdate, empmail, empname, emp
 ( '3',"수원시" , '대리', '2024-02-20', 'h@h.h', '황정은', '2400010', '010-5678-1234', '과장', '010404',  '$2a$10$3bTPWOK5IgcB5hiq5rmLoufBA7Kv/4qLO2vvycmkLwX1QXc7beoWK'), 
 ( '3',"수원시" , '대리', '2024-02-20', 'h@h.h', '서예성', '2400011', '010-5678-1234', '과장', '010404',  '$2a$10$3bTPWOK5IgcB5hiq5rmLoufBA7Kv/4qLO2vvycmkLwX1QXc7beoWK'),
  ( '3',"수원시" , '대리', '2024-02-20', 'h@h.h', '조현주', '2400012', '010-5678-1234', '과장', '010404', '$2a$10$3bTPWOK5IgcB5hiq5rmLoufBA7Kv/4qLO2vvycmkLwX1QXc7beoWK'), 
- ( '4',"수원시" , '과장', '2024-02-21', 'i@i.i', '김지연', '2400014', '010-9876-5432', '부장', '020505', '$2a$10$3bTPWOK5IgcB5hiq5rmLoufBA7Kv/4qLO2vvycmkLwX1QXc7beoWK'), 
- ( '5',"수원시" , '부장', '2024-02-22', 'j@j.j', '박준호', '2400015', '010-1234-5678', '인턴', '030606',  '$2a$10$3bTPWOK5IgcB5hiq5rmLoufBA7Kv/4qLO2vvycmkLwX1QXc7beoWK');
+ ( '4',"수원시" , '과장', '2024-02-21', 'i@i.i', '김지연', '2400013', '010-9876-5432', '부장', '020505', '$2a$10$3bTPWOK5IgcB5hiq5rmLoufBA7Kv/4qLO2vvycmkLwX1QXc7beoWK'), 
+ ( '5',"수원시" , '부장', '2024-02-22', 'j@j.j', '박준호', '2400014', '010-1234-5678', '인턴', '030606',  '$2a$10$3bTPWOK5IgcB5hiq5rmLoufBA7Kv/4qLO2vvycmkLwX1QXc7beoWK');
