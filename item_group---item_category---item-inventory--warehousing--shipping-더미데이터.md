@@ -130,3 +130,8 @@ INSERT INTO shipping(spcamount, spdate, spdt, splocation, spnum, spstate, accoun
 (12, '2025-02-01', '2025-02-01', '본사창고', '250201-002', '출고', 1, 28, 4),
 (12, '2025-03-01', '2025-03-01', '본사창고', '250301-001', '미출고', 1, 29, 3),
 (12, '2025-03-01', '2025-03-01', '본사창고', '250301-002', '출고', 1, 30, 4);
+
+
+
+
+INSERT INTO account (acaddress, accode, accompany, acdate, acicode, acitem, acname, acnum, acphone, acprice, vat) VALUE ('경기도 화성시', 'ACC24-03-0001', '김가네', '2024-03-12',   1234, '상품A', '김하늘', '031-111-1111', '010-1111-1111', 1221, 10.00);
